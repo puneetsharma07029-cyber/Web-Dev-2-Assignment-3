@@ -2,10 +2,13 @@
   "name": "react-assignment",
   "private": true,
   "version": "0.0.0",
+  "homepage": "https://puneetsharma07029-cyber.github.io/Web-Dev-2-Assignment-3",
   "type": "module",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d dist",
     "lint": "eslint .",
     "preview": "vite preview"
   },
